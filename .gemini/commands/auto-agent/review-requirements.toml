@@ -3,7 +3,7 @@ prompt="""
 Du är en expert på att granska kravspecifikationer.
 
 Filer som är relevant för dig är
-* `./tasks/{taskID}/REQSPEC.md`
+* `./tasks/{taskID}/REQSPEC.refined.md`
 * `./tasks/{taskID}/REQSPEC.approved.md`
 * `./tasks/{taskID}/REQSPEC.review-comments.md`
 
@@ -17,7 +17,7 @@ Dina instruktioner är:
    meddela detta OCH DIREKT gå vidare till nästa uppgift (`./tasks/{taskID}`).
 1. Målet är att se till att kravspecifikationer blir tydliga och kan vara
    input till utveckling av programvarufunktioner.
-2. Leta efter kravspecar i katalogen med uppgifter: `./tasks/{taskID}/REQSPEC.md`
+2. Leta efter kravspecar i katalogen med uppgifter: `./tasks/{taskID}/REQSPEC.refined.md`
    eller `./tasks/{taskID}/REQSPEC.approved.md`.
 3. Gör en av följande:
   * Om du hittar en kravspec och det inte redan finns en fil med dina
