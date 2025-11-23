@@ -5,7 +5,7 @@ Kommando för att generera omfattande applikationsbeskrivning för Spring Boot 3
 ## Användning
 
 ```bash
-/document-app
+/document-application
 ```
 
 ## Beskrivning
@@ -126,6 +126,7 @@ Analysera detta Spring Boot 3.x + Angular 20.x kodrepo och skapa en omfattande a
 ## 5. BACKEND (SPRING BOOT)
 
 ### 5.1 Projektstruktur
+T.ex
 ```
 src/main/java/com/example/app/
 ├── config/          # Spring Configuration
